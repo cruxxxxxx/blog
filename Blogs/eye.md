@@ -3,7 +3,7 @@ title: inside
 description: ""
 pubDate: 2026-11-21
 tags: []
-draft: false
+draft: true
 cover:
 coverAlt: ""
 coverWidth:
