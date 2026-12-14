@@ -28,8 +28,8 @@ jobs:
     outputs:
       privacy_issues: ${{ steps.process.outputs.privacy_issues }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -45,7 +45,9 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq libimage-exiftool-perl libheif-examples ffmpeg
-          npm ci
+
+      # sharp, for both the inbox photos and the thumbnails
+      - run: npm ci
 
       - id: process
         if: steps.inbox.outputs.has_media == 'true'
@@ -57,6 +59,17 @@ jobs:
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
           R2_PUBLIC: ${{ secrets.R2_PUBLIC }}
         run: node bin/process-media.mjs
+
+      # every photo a post uses (however it was uploaded) gets a small square
+      # copy for the site's post list; existing ones are skipped
+      - name: Make list thumbnails on R2
+        env:
+          R2_KEY: ${{ secrets.R2_KEY }}
+          R2_SECRET: ${{ secrets.R2_SECRET }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_PUBLIC: ${{ secrets.R2_PUBLIC }}
+        run: node bin/make-thumbs.mjs
 
       - if: steps.inbox.outputs.has_media == 'true'
         name: Commit rewritten notes

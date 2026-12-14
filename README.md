@@ -119,6 +119,18 @@ photos, inline, instead of a big title link. Use `Templates/note.md`
 (frontmatter is just `pubDate` with a time, and `draft: false`). Keep them in
 `Blogs/notes/`, named by timestamp, e.g. `2026-10-01-1432.md`.
 
+## Thumbnails
+
+The post list on hypnotize.works shows a small square of each post's cover
+(or first photo). `bin/make-thumbs.mjs` makes them: for every R2 photo a post
+links to, and every video's poster, it uploads `<name>-thumb.webp` (280px,
+centre-cropped) beside it. CI runs it on every push, after the phone media
+step, and skips thumbnails that already exist. Until one exists the site uses
+the full photo.
+
+To backfill by hand (reads R2 credentials from the Image Upload Toolkit
+config): `node bin/make-thumbs.mjs` (`--dry-run` to only list).
+
 ## Posting from your phone
 
 The desktop plugins (Image Upload Toolkit, Attachment Uploader) can't run on
