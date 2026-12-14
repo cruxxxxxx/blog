@@ -123,7 +123,7 @@ photos, inline, instead of a big title link. Use `Templates/note.md`
 
 The post list on hypnotize.works shows a small square of each post's cover
 (or first photo). `bin/make-thumbs.mjs` makes them: for every R2 photo a post
-links to, and every video's poster, it uploads `<name>-thumb.webp` (280px,
+links to, and every video's poster, it uploads `<name>-thumb400.webp` (400px,
 centre-cropped) beside it. CI runs it on every push, after the phone media
 step, and skips thumbnails that already exist. Until one exists the site uses
 the full photo.

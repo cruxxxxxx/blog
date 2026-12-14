@@ -3,7 +3,7 @@
  * Small square thumbnails for the blog index on hypnotize.works.
  *
  * For every R2 photo a post links to (and every video's poster), make sure
- * `<name>-thumb.webp` sits beside it on R2: THUMB_SIZE px square, cropped from
+ * `<name>-thumb400.webp` sits beside it on R2: THUMB_SIZE px square, cropped from
  * the centre. The site's post list shows that instead of the full photo, and
  * falls back to the full photo while a thumbnail doesn't exist yet.
  *
@@ -28,9 +28,13 @@ const VAULT_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const POSTS_DIR = join(VAULT_ROOT, 'Blogs');
 const R2_CONFIG = join(VAULT_ROOT, '.obsidian/plugins/image-upload-toolkit/data.json');
 
-// the list shows them at about 90 CSS px; this covers 3x screens
-const THUMB_SIZE = 280;
-const WEBP_QUALITY = 72;
+// The list shows them at about 90 CSS px; this covers 3x screens with room to
+// spare. Changing the look means a new suffix too: Cloudflare and browsers
+// keep serving a cached thumbnail under its old name.
+const THUMB_SIZE = 400;
+const WEBP_QUALITY = 88;
+const THUMB_SUFFIX = '-thumb400.webp';
+const ANY_THUMB = /-thumb\d*\.webp$/;
 
 const PHOTO_URL = /\.(jpe?g|png|webp|gif|avif)$/i;
 const VIDEO_URL = /\.(mp4|webm|mov|m4v)$/i;
@@ -84,7 +88,7 @@ function thumbnailSources(note, publicUrl) {
   const urls = [];
   for (const [url] of note.matchAll(ANY_URL)) {
     const bare = url.split(/[?#]/)[0];
-    if (!bare.startsWith(`${publicUrl}/`) || bare.endsWith('-thumb.webp')) {
+    if (!bare.startsWith(`${publicUrl}/`) || ANY_THUMB.test(bare)) {
       continue;
     }
     if (VIDEO_URL.test(bare)) {
@@ -98,7 +102,7 @@ function thumbnailSources(note, publicUrl) {
 
 /** Same rule as thumbUrlFor in the site's src/blog/lib/media.mjs. */
 function thumbUrlFor(url) {
-  return url.replace(/\.[^./]+$/, '-thumb.webp');
+  return url.replace(/\.[^./]+$/, THUMB_SUFFIX);
 }
 
 async function exists(url) {
@@ -117,7 +121,8 @@ async function makeThumb(sourceUrl, thumbUrl, r2) {
   const thumb = await sharp(Buffer.from(await response.arrayBuffer()), { animated: false })
     .rotate()
     .resize(THUMB_SIZE, THUMB_SIZE, { fit: 'cover' })
-    .webp({ quality: WEBP_QUALITY })
+    // full-resolution colour: the default halves it, which smears edges
+    .webp({ quality: WEBP_QUALITY, smartSubsample: true, effort: 6 })
     .toBuffer();
   const workDir = mkdtempSync(join(tmpdir(), 'make-thumbs-'));
   try {
