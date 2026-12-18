@@ -102,7 +102,7 @@ during the show, i also thought about little mike being at this venue and seeing
 
 glassjaw has always, and continues, to give me a blueprint to lookup to. daryl and justin are two of my heroes. i watched an interview justin did recently where he gave credit to his elementary school band teacher, 'mr. bonasara', for teaching him important fundamentals. this teacher was talented, but also a character in his own right. if you're from long island, you can imagine just what he's like. and that's the beauty of glassjaw. i'm lucky enough to understand their language. there's almost no need to explain.  
 
-i love glassjaw because like a lot of great new york bands, you can hear the diversity of their influences and the anxiety/pressure in their music. they're pioneers. they're unwavering hardcore kids but also just music nerds. they saw the beauty in simple swiss inspired design (before charli xcx AND their color was green) but they're also a bunch of sarcastic assholes.
+i love glassjaw because like a lot of great new york bands, you can hear the diversity of their influences and the anxiety/pressure in their music. they're pioneers. they're unwavering hardcore kids but also just music nerds. they saw the beauty in minimalist design (before charli xcx AND their color was green) but also took the piss out of it by being a bunch of sarcastic assholes.
 
 they make me feel proud to be from long island, because that's where glassjaw is from.
 
