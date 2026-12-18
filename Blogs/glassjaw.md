@@ -65,8 +65,7 @@ i went home buzzing, ended up meeting up with mjd and staying up until 7am. i fe
 
 ![glassjaw 1797612408954](https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/glassjaw-1797612408954.webp)
 
-(me with the free poster from the show... but i think i may have thrown it a few years ago 
-T-T)
+(me with the free poster from the show... but i think i may have thrown it a few years ago... dumbass!)
 
 ----
 for many years, i wouldn't listen to much glassjaw. i LOVED worship & tribute but i never really got into their discog. again, a bit of a block for some reason. i was excited when 'material control' came out in 2017, but then i kinda forgot about them again outside of listening to W&T a few times a year.
