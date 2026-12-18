@@ -94,9 +94,9 @@ me and stace got tickets and headed out on a monday night to make sure we were t
 
 during the show, i also thought about little mike being at this venue and seeing this band. now i live basically down the street with my gf who is also a gj fan.. i thought about how i've grown as a person and how different i feel, yet i still carry that little mike in there. just kinda crazy shit yknow.
 
+<video src="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9810-36786683.mp4" poster="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9810-36786683-poster.webp" controls preload="none" playsinline></video>
 
-
-(gj doing ape dos mil, 23 years after that first yt video.)<video src="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9810-36786683.mp4" poster="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9810-36786683-poster.webp" controls preload="none" playsinline></video>
+(gj doing ape dos mil, 23 years after that first yt video.)
 
 ---
 
@@ -105,3 +105,5 @@ glassjaw has always, and continues, to give me a blueprint to lookup to. daryl a
 i love glassjaw because like a lot of great new york bands, you can hear the diversity of their influences and the anxiety/pressure in their music. they're pioneers. they're unwavering hardcore kids but also just music nerds. they saw the beauty in simple swiss inspired design (before charli xcx AND their color was green) but they're also a bunch of sarcastic assholes.
 
 they make me feel proud to be from long island, because that's where glassjaw is from.
+
+![glassjaw 1797630685245](https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/glassjaw-1797630685245.webp)
