@@ -7,6 +7,7 @@ draft: false
 cover:
 coverAlt: ""
 coverWidth:
+thumbnail: glassjaw-1797630685245.webp
 ---
 ![glassjaw 1797630241748](https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/glassjaw-1797630241748.webp)
 
@@ -106,4 +107,4 @@ i love glassjaw because like a lot of great new york bands, you can hear the div
 
 they make me feel proud to be from long island, because that's where glassjaw is from.
 
-![glassjaw 1797630685245](https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/glassjaw-1797630685245.webp)
+![glassjaw 1797630685245|659x879](https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/glassjaw-1797630685245.webp)
