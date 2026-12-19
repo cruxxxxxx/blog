@@ -9,7 +9,7 @@ coverAlt: ""
 coverWidth:
 thumbnail: glassjaw-1797630685245.webp
 ---
-![glassjaw 1797630241748](https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/glassjaw-1797630241748.webp)
+![glassjaw 1797630241748|700x933](https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/glassjaw-1797630241748.webp)
 
 i don't know if i can understate the importance of glassjaw on me, especially as someone from long island
 
@@ -65,8 +65,6 @@ i went home buzzing, ended up meeting up with mjd and staying up until 7am. i fe
 
 ![glassjaw 1797612408954](https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/glassjaw-1797612408954.webp)
 
-(me with the free poster from the show... but i think i may have thrown it a few years ago... dumbass!)
-
 ----
 for many years, i wouldn't listen to much glassjaw. i LOVED worship & tribute but i never really got into their discog. again, a bit of a block for some reason. i was excited when 'material control' came out in 2017, but then i kinda forgot about them again outside of listening to W&T a few times a year.
 
@@ -75,12 +73,12 @@ in 2023, now 31 years old, i saw they were playing a show near NYE. fuck yeah. i
 they were playing warsaw in greenpoint. another favorite venue that i'd been to a few times. 
 
 on a freezing cold night, we trekked to the show. it was so fun to share that experience with stace and it remains one of our most memorable dates. she was on the front lines of the pit and encouraged me to get in there. i thought, 'yeah, this is definitely someone i can see myself with'. 
-
+<video src="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9809-5bb10f5c.mp4" poster="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9809-5bb10f5c-poster.webp" controls preload="none" playsinline></video>
 as for the show, i was totally transported back. i was enamored with the band's presence and the crowd's passion. 
 
 afterwards, i listened to 'our color green ep' nonstop. how did i not get this before! i must've listened to it 30 times that week. i had a new favorite and a much needed reminder that i love glassjaw. 
 
-<video src="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-3232-7de41989.mp4" poster="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-3232-7de41989-poster.webp" controls preload="none" playsinline></video>(you can spot me spinning around in the pit lmao)
+<video src="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-3232-7de41989.mp4" poster="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-3232-7de41989-poster.webp" controls preload="none" playsinline></video>
 
 ---
 
@@ -94,9 +92,7 @@ me and stace got tickets and headed out on a monday night to make sure we were t
 
 during the show, i also thought about little mike being at this venue and seeing this band. now i live basically down the street with my gf who is also a gj fan.. i thought about how i've grown as a person and how different i feel, yet i still carry that little mike in there. just kinda crazy shit yknow.
 
-<video src="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9810-36786683.mp4" poster="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9810-36786683-poster.webp" controls preload="none" playsinline></video>
 
-(gj doing ape dos mil, 23 years after that first yt video.)
 
 ---
 
