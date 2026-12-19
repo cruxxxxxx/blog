@@ -69,7 +69,7 @@ in 2023, now 31 years old, i saw they were playing a show near NYE. fuck yeah. i
 they were playing warsaw in greenpoint. another favorite venue. 
 
 on a freezing cold night, we trekked to the show. it was so fun to share that experience with stace and it remains one of our most memorable dates. she was on the front lines of the pit and encouraged me to get in there. i thought, 'yeah, this is definitely someone i can see myself with'. 
-<video src="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9809-5bb10f5c.mp4" poster="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9809-5bb10f5c-poster.webp" controls preload="none" playsinline></video>
+
 as for the show, i was totally transported back. i was enamored with the band's presence and the crowd's passion. 
 
 afterwards, i listened to 'our color green ep' nonstop. how did i not get this before! i had a new favorite and a much needed reminder that i love glassjaw. 
@@ -88,7 +88,7 @@ me and stace got tickets and headed out on a monday night. when the band hit the
 
 during the show, i also thought about little mike being at this venue and seeing this band. now i live basically down the street with my gf who is also a gj fan.. i thought about how i've grown as a person and how different i feel, yet i still carry that little mike in there. just kinda crazy shit yknow.
 
-
+<video src="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9809-5bb10f5c.mp4" poster="https://pub-be6ccf62868a47c8a1914a722f1b27fc.r2.dev/blog/2026/12/img-9809-5bb10f5c-poster.webp" controls preload="none" playsinline></video>
 
 ---
 
